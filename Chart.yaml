@@ -1,0 +1,6 @@
+apiVersion: v2
+name: exp1-chart
+description: Helm chart for exp1 web application
+type: application
+version: 0.1.0
+appVersion: "1.0"

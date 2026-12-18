@@ -1,0 +1,19 @@
+replicaCount: 2
+
+appLabel: exp1
+
+image:
+  repository: zahar029/test
+  tag: "1"
+  pullPolicy: IfNotPresent
+
+imagePullSecrets:
+  - name: regcred
+
+containerPort: 8080
+
+service:
+  type: NodePort
+  port: 8080
+  targetPort: 8080
+  nodePort: 30080
